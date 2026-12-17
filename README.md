@@ -1,7 +1,7 @@
 # Media Library for Laravel Rust
 
 <!-- crenspire:header -->
-![Laravel Rust 0.3](https://img.shields.io/badge/Laravel%20Rust-0.3-ff2d20) ![Rust 1.99+](https://img.shields.io/badge/rust-1.99%2B-dea584) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+![Laravel Rust 0.4](https://img.shields.io/badge/Laravel%20Rust-0.4-ff2d20) ![Rust 1.99+](https://img.shields.io/badge/rust-1.99%2B-dea584) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Also available for Laravel Go: [crenspire/laravel-go-medialibrary](https://github.com/crenspire/laravel-go-medialibrary).
 
@@ -28,7 +28,7 @@ Also available for Laravel Go: [crenspire/laravel-go-medialibrary](https://githu
 It is the Rust counterpart of the Laravel Go package [`github.com/crenspire/laravel-go-medialibrary`](https://github.com/crenspire/laravel-go-medialibrary): both use the same `media` table and the same environment variables, so applications on both stacks can share a database.
 
 > [!WARNING]
-> This package targets Laravel Rust 0.3, which is in beta. A framework release may break it until both reach 1.0.
+> This package targets Laravel Rust 0.4, which is in beta. A framework release may break it until both reach 1.0.
 
 <a name="installation"></a>
 ## Installation

@@ -1,6 +1,6 @@
 [package]
 name = "crenspire-medialibrary"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
 license = "MIT"
@@ -15,7 +15,7 @@ include = ["src/**", "database/migrations/**", "build.rs", "Cargo.toml", "README
 name = "crenspire_medialibrary"
 
 [dependencies]
-laravel-rust = { version = "0.3", default-features = false, features = ["database"] }
+laravel-rust = { version = "0.4", default-features = false, features = ["database"] }
 # Conversions decode and resize JPEG, PNG, and GIF files. The framework doesn't depend on `image`.
 image = { version = "0.25.6", default-features = false, features = ["gif", "jpeg", "png"] }
 # The same MIME sniffing the framework uses for uploads.
@@ -27,7 +27,7 @@ thiserror = "2"
 tokio = { version = "1", features = ["fs", "io-util"] }
 
 [dev-dependencies]
-laravel-rust = { version = "0.3", default-features = false, features = ["database-sqlite"] }
+laravel-rust = { version = "0.4", default-features = false, features = ["database-sqlite"] }
 image = { version = "0.25.6", default-features = false, features = ["png"] }
 
 [package.metadata.docs.rs]

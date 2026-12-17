@@ -32,7 +32,7 @@
 //! migration that creates the `media` table. The `README` lists the environment variables, which
 //! [`MediaConfig`] reads.
 //!
-//! This crate targets Laravel Rust 0.3, which is in beta, and may break with a framework release.
+//! This crate targets Laravel Rust 0.4, which is in beta, and may break with a framework release.
 
 mod adder;
 mod commands;
